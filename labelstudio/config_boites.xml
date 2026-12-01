@@ -1,0 +1,9 @@
+<View>
+  <Header value="Tracez une boîte autour de chaque objet"/>
+  <Image name="image" value="$image" zoom="true" zoomControl="true"/>
+  <RectangleLabels name="label" toName="image">
+    <Label value="BNC" background="#E6194B"/>
+    <Label value="DE9" background="#3CB44B"/>
+    <Label value="Relais" background="#4363D8"/>
+  </RectangleLabels>
+</View>

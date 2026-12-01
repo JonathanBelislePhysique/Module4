@@ -1,0 +1,10 @@
+# Environnement virtuel SÉPARÉ pour TensorFlow (scripts 11, 16, 17 et 18)
+#   py -3.11 -m venv venv_tensorflow
+#   venv_tensorflow\Scripts\activate
+#   pip install -r requirements_tensorflow.txt
+#
+# Sous Windows natif, TensorFlow utilise seulement le CPU.
+# Pour le GPU, il faut passer par WSL2 (Linux) et installer : pip install "tensorflow[and-cuda]"
+tensorflow==2.21.0
+opencv-python==5.0.0.93
+matplotlib==3.10.7

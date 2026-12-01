@@ -1,0 +1,20 @@
+# Environnement virtuel du module 4 (Python 3.11.9) : détection et segmentation avec Ultralytics
+#
+# ÉTAPE 1 - Installer PyTorch AVANT Ultralytics, avec l'index CUDA qui correspond à votre carte :
+#   GPU NVIDIA récent (pilote 580 ou plus) :
+#     pip install torch torchvision --index-url https://download.pytorch.org/whl/cu132
+#   Sans GPU NVIDIA :
+#     pip install torch torchvision
+#
+# ÉTAPE 2 - Installer le reste :
+#     pip install -r requirements.txt
+#
+ultralytics==8.4.192
+# Version de Matplotlib déjà utilisée au module 3. Les versions plus récentes (3.11.x) peuvent être
+# bloquées par le Contrôle intelligent des applications de Windows (« Une stratégie de contrôle
+# d'application a bloqué ce fichier »).
+matplotlib==3.10.7
+# Keras 3 avec le moteur PyTorch (scripts 11, 12, 17, 18 et 19, MOTEUR = 'torch')
+keras==3.15.1
+# Applications PyQt6 (scripts 12 et 19), même version qu’au module 3
+PyQt6==6.9.1

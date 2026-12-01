@@ -1,0 +1,7 @@
+# Environnement virtuel SÉPARÉ pour Label Studio (outil d'annotation)
+#   py -3.11 -m venv venv_labelstudio
+#   venv_labelstudio\Scripts\activate
+#   pip install -r requirements_labelstudio.txt
+#   label-studio start
+label-studio==1.23.2
+sentry-sdk<3

@@ -1,0 +1,109 @@
+QDialog {
+	background-color: #222222;
+}
+
+QWidget {
+	background-color: #222222;
+}
+
+QLabel {
+    font-size: 16px;
+	color: #fafafa;
+}
+
+QLabel:disabled {
+	color: #006480;
+}
+
+QComboBox {
+    font-size: 16px;
+	color: #fafafa;
+}
+
+QPushButton {
+    background-color: #C7D415;
+    color: rgb(30, 30, 30);
+    border: 0px solid rgb(75, 75, 75);
+    border-radius: 6px;
+    font-size: 16px;
+    padding: 0px 8px 0px 8px;
+    min-height: 32px;
+}
+
+QPushButton::hover {
+    background-color: #B7C405;
+}
+
+QPushButton::disabled {
+    background-color: #444444;
+    color: rgb(30, 30, 30);
+    border: 0px solid rgb(75, 75, 75);
+    border-radius: 2px;
+    font-size: 16px;
+    padding: 0px 8px 0px 8px;
+    min-height: 32px;
+}
+
+QDialog {
+	background-color: #232323;
+}
+
+QLabel {
+    font-size: 16px;
+	color: #fafafa;
+
+}
+
+QLineEdit {
+    font-size: 16px;
+	color: #fafafa;
+}
+
+QListWidget {
+    font-size: 16px;
+	color: #fafafa;
+}
+
+
+QSpinBox {
+	height: 30px;
+	font-size: 16px;
+	background-color: rgb(30, 30, 30);
+	color: rgb(180, 180, 180);
+}
+
+QSlider::groove:horizontal {
+	border: 0px solid transparent;
+	height: 8px;
+	margin: 2px 0;
+	background-color: rgb(200, 200, 200);
+	border-radius: 4px;
+}
+
+QSlider::sub-page:horizontal {
+	background: #009DAC;
+	border-radius: 4px;
+}
+
+QSlider::handle:horizontal {
+	background-color: #026380;
+	height: 18px;
+	width: 18px;
+	border: 0px solid transparent;
+	margin: -5px 0;
+	border-radius: 9px;
+}
+
+
+
+
+
+
+QListWidget::item {
+    padding: 4px;
+}
+
+QRadioButton {
+    font-size: 16px;
+    color: #fafafa;
+}

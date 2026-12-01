@@ -1,0 +1,9 @@
+<View>
+  <Header value="Tracez le contour de chaque objet (cliquez sur le premier point pour fermer le polygone)"/>
+  <Image name="image" value="$image" zoom="true" zoomControl="true"/>
+  <PolygonLabels name="label" toName="image" strokeWidth="2" pointSize="small" opacity="0.4">
+    <Label value="dollar" background="#E6194B"/>
+    <Label value="25cents" background="#3CB44B"/>
+    <Label value="1cent" background="#4363D8"/>
+  </PolygonLabels>
+</View>
